@@ -1,0 +1,22 @@
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="66"
+    android:viewportHeight="66">
+    <group
+        android:translateX="-21"
+        android:translateY="-21">
+        <path
+            android:pathData="M54,26 L76,34 V52 C76,67 67,77 54,83 C41,77 32,67 32,52 V34 Z"
+            android:strokeColor="@android:color/black"
+            android:strokeWidth="5"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M45,54 L51.5,60.5 L64,47"
+            android:strokeColor="@android:color/black"
+            android:strokeWidth="4.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

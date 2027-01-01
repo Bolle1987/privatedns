@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Accesos directos</string>
+    <string name="launcher_shortcuts_hint">Según el dispositivo o el lanzador, puede que se muestren menos accesos directos.</string>
+    <string name="launcher_shortcuts_summary">En el icono de la app</string>
+</resources>

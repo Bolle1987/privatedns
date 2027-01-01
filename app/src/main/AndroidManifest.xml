@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manifest adapted from Private DNS Quick Setting v3.0.
+  Copyright (c) 2027 Bolle (changes) - https://github.com/Bolle1987
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission
+        android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <queries>
+        <package android:name="${applicationId}" />
+    </queries>
+
+    <application android:hasFragileUserData="true"
+        android:name=".PrivateDnsApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.PrivateDns">
+
+        <activity
+            android:name=".activity.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity-alias
+            android:name=".SystemSettings"
+            android:targetActivity=".activity.MainActivity"
+            android:exported="true"
+            android:label="@string/system_settings_entry">
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:name=".activity.SelectDnsActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.PrivateDns.Dialog">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activity.DnsToggleActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_shortcut_toggle"
+            android:label="@string/toggle_dns"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.PrivateDns.NoDisplay" />
+        <activity
+            android:name=".activity.DnsOffActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_shortcut_off"
+            android:label="@string/set_dns_off"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.PrivateDns.NoDisplay" />
+        <activity
+            android:name=".activity.DnsAutoActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_shortcut_auto"
+            android:label="@string/set_dns_auto"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.PrivateDns.NoDisplay" />
+        <activity
+            android:name=".activity.DnsOnActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_shortcut_on"
+            android:label="@string/set_dns_on"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.PrivateDns.NoDisplay" />
+
+        <service
+            android:name=".service.PrivateDnsTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_dns_auto"
+            android:label="@string/tile_name"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+            <meta-data
+                android:name="android.service.quicksettings.TILE_CATEGORY"
+                android:value="android.service.quicksettings.CATEGORY_CONNECTIVITY" />
+
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".receiver.LocaleChangedReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    </application>
+</manifest>

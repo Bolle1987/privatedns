@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Shortcuts</string>
+    <string name="launcher_shortcuts_hint">Depending on your device or launcher, fewer shortcuts may be displayed.</string>
+    <string name="launcher_shortcuts_summary">On the app icon</string>
+</resources>

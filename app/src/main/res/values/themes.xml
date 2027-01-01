@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PrivateDns" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorBackground">#F3F3F3</item>
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.PrivateDns.Dialog" parent="android:Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:colorBackground">#F3F3F3</item>
+    </style>
+
+    <style name="Theme.PrivateDns.NoDisplay" parent="Theme.PrivateDns">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowNoDisplay">true</item>
+    </style>
+</resources>

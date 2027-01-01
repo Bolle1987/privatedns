@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Zapisz diagnostykę</string>
+    <string name="about_summary">Wersja · Opinia</string>
+    <string name="diagnosis_short">Diagnostyka</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%d awaria</item>
+        <item quantity="few">%d awarie</item>
+        <item quantity="many">%d awarii</item>
+        <item quantity="other">%d awarii</item>
+    </plurals>
+    <string name="diagnosis_saved">Zapisano diagnostykę</string>
+    <string name="diagnosis_error">Nie udało się zapisać diagnostyki.</string>
+</resources>

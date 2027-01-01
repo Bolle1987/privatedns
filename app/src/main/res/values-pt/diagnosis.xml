@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Salvar diagnóstico</string>
+    <string name="about_summary">Versão · Feedback</string>
+    <string name="diagnosis_short">Diagnóstico</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%d falha</item>
+        <item quantity="many">%d falhas</item>
+        <item quantity="other">%d falhas</item>
+    </plurals>
+    <string name="diagnosis_saved">Diagnóstico salvo</string>
+    <string name="diagnosis_error">Não foi possível salvar o diagnóstico.</string>
+</resources>

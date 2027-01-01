@@ -1,0 +1,8 @@
+<!--
+  Debug labels adapted from Private DNS Quick Setting v3.0.
+  Copyright (c) 2027 Bolle (changes) - https://github.com/Bolle1987
+-->
+<resources>
+    <string name="app_name">Private DNS - Debug</string>
+    <string name="tile_name">Private DNS - Debug</string>
+</resources>

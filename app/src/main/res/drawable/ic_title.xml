@@ -1,0 +1,12 @@
+<!-- Google Material Icons, title (Apache-2.0).
+     Source: https://github.com/google/material-design-icons/blob/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7/src/editor/title/materialicons/24px.svg
+     Converted to Android VectorDrawable. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M5,4v3h5.5v12h3L13.5,7L19,7L19,4z" />
+</vector>

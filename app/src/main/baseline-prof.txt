@@ -1,0 +1,6 @@
+Ldigital/boll/privatedns/activity/MainActivity**;
+HSPLdigital/boll/privatedns/activity/MainActivity**->**(**)**
+Ldigital/boll/privatedns/ui/MainScreenKt**;
+HSPLdigital/boll/privatedns/ui/MainScreenKt**->**(**)**
+Ldigital/boll/privatedns/viewmodel/MainViewModel**;
+HSPLdigital/boll/privatedns/viewmodel/MainViewModel**->**(**)**

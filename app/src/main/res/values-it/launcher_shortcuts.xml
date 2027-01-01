@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Scorciatoie</string>
+    <string name="launcher_shortcuts_hint">A seconda del dispositivo o del launcher, potrebbero essere visualizzate meno scorciatoie.</string>
+    <string name="launcher_shortcuts_summary">Sull\'icona dell\'app</string>
+</resources>

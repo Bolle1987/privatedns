@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<lint>
+    <issue id="CheckResult">
+        <ignore path="**/ui/Menus.kt" />
+    </issue>
+    <issue id="LogNotTimber">
+        <ignore path="**/privatedns/Diagnosis.kt" />
+        <ignore path="**/storage/FreshDocument.kt" />
+    </issue>
+    <issue id="UseKtx">
+        <ignore path="**/privatedns/Diagnosis.kt" />
+        <ignore path="**/ui/Feedback.kt" />
+    </issue>
+</lint>

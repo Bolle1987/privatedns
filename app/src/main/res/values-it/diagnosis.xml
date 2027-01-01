@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Salva diagnosi</string>
+    <string name="about_summary">Versione · Feedback</string>
+    <string name="diagnosis_short">Diagnosi</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%d arresto anomalo</item>
+        <item quantity="many">%d arresti anomali</item>
+        <item quantity="other">%d arresti anomali</item>
+    </plurals>
+    <string name="diagnosis_saved">Diagnosi salvata</string>
+    <string name="diagnosis_error">Impossibile salvare la diagnosi.</string>
+</resources>

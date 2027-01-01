@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle (changes) - https://github.com/Bolle1987 -->
+<resources>
+    <style name="Theme.PrivateDns" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorBackground">#121318</item>
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.PrivateDns.Dialog" parent="android:Theme.Material.Dialog.NoActionBar">
+        <item name="android:colorBackground">#121318</item>
+    </style>
+</resources>
